@@ -1,6 +1,6 @@
 {
-  "version": "2.35",
-  "versionCode": 47,
+  "version": "2.36",
+  "versionCode": 48,
   "apkUrl": "https://raw.githubusercontent.com/jhordysalles190-byte/auto-entregas10-updates/main/AutoEntregas10.apk",
-  "notes": "Nova atualização disponível."
+  "notes": "Correção do aviso de atualização e do toque invisível em qualquer app."
 }
