@@ -1,6 +1,6 @@
 {
   "version": "Versão Beta",
-  "versionCode": 50,
+  "versionCode": 51,
   "apkUrl": "https://raw.githubusercontent.com/jhordysalles190-byte/auto-entregas10-updates/main/AutoEntregas10.apk",
-  "notes": "Toque invisível mais seguro: arrastar/rolar não esconde mais a bolha."
+  "notes": "Reativação online: quando você reativar a key no gerador, o app do cliente libera sozinho, sem trocar código. Atualize uma vez para ativar."
 }
