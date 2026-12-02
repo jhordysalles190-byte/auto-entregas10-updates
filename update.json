@@ -1,6 +1,6 @@
 {
-  "version": "2.37",
-  "versionCode": 49,
+  "version": "Versão Beta",
+  "versionCode": 50,
   "apkUrl": "https://raw.githubusercontent.com/jhordysalles190-byte/auto-entregas10-updates/main/AutoEntregas10.apk",
-  "notes": "Aviso de atualização uma vez por versão e bolha invisível em qualquer aplicativo."
+  "notes": "Toque invisível mais seguro: arrastar/rolar não esconde mais a bolha."
 }
