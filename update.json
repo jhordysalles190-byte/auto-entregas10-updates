@@ -1,6 +1,6 @@
 {
   "version": "Versão Beta",
-  "versionCode": 51,
+  "versionCode": 68,
   "apkUrl": "https://raw.githubusercontent.com/jhordysalles190-byte/auto-entregas10-updates/main/AutoEntregas10.apk",
-  "notes": "Reativação online: quando você reativar a key no gerador, o app do cliente libera sozinho, sem trocar código. Atualize uma vez para ativar."
+  "notes": "Aceite sem atraso: o bot acha 'Aceitar/Recusar' direto pelo texto, confirma sozinho o 'Deseja realmente aceitar?' e, se o arrasto nao pegar, tenta de novo em 1,4 s. Novo 'Pausar tudo (usar banco)' desliga acessibilidade, bolha, vigia, avisos e fecha o app; 'Voltar a funcionar' religa. Depois de atualizar, ligue a acessibilidade de novo."
 }
