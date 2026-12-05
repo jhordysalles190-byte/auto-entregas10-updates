@@ -1,6 +1,6 @@
 {
   "version": "Versão Beta",
-  "versionCode": 68,
+  "versionCode": 69,
   "apkUrl": "https://raw.githubusercontent.com/jhordysalles190-byte/auto-entregas10-updates/main/AutoEntregas10.apk",
-  "notes": "Aceite sem atraso: o bot acha 'Aceitar/Recusar' direto pelo texto, confirma sozinho o 'Deseja realmente aceitar?' e, se o arrasto nao pegar, tenta de novo em 1,4 s. Novo 'Pausar tudo (usar banco)' desliga acessibilidade, bolha, vigia, avisos e fecha o app; 'Voltar a funcionar' religa. Depois de atualizar, ligue a acessibilidade de novo."
+  "notes": "Aviso de atualizacao tambem em segundo plano: o app confere de 3 em 3 horas e deixa um aviso na barra, mesmo sem voce abrir. A consulta agora usa link direto (sem limite do GitHub), entao todos recebem. Mantem o aceite sem atraso e o 'Pausar tudo (usar banco)'. Depois de atualizar, ligue a acessibilidade de novo."
 }
