@@ -1,6 +1,7 @@
 {
-  "version": "Versão Beta",
-  "versionCode": 69,
+  "version": "2.20",
+  "versionCode": 70,
   "apkUrl": "https://raw.githubusercontent.com/jhordysalles190-byte/auto-entregas10-updates/main/AutoEntregas10.apk",
-  "notes": "Aviso de atualizacao tambem em segundo plano: o app confere de 3 em 3 horas e deixa um aviso na barra, mesmo sem voce abrir. A consulta agora usa link direto (sem limite do GitHub), entao todos recebem. Mantem o aceite sem atraso e o 'Pausar tudo (usar banco)'. Depois de atualizar, ligue a acessibilidade de novo."
+  "sha256": "c5a42eee55e0cca4589f75c21b888a5285ebca82c0f4cbfd12af0b29713192ea",
+  "notes": "Aceite mais rapido: swipe de 110 ms (repete sozinho se o card ficar), pre-armamento pela notificacao (antes da tela montar) e watchdog com batida. Atualizacao agora e conferida por SHA-256 e pela assinatura do app. O modo padrao do Entregas10 2.3.0 e deslizar (swipe)."
 }
